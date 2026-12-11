@@ -1,5 +1,7 @@
 # Portfolio Mehdi Hmaiss — Brand Edition V4
 
+[Consulter le portfolio](https://itztov4r.github.io/Mehdi-Hmaiss/) · [Télécharger le CV (PDF)](assets/cv-mehdi-hmaiss.pdf)
+
 Version complète du portfolio (site HTML/CSS/JavaScript, statique, compatible GitHub Pages).
 
 ## Démarrer
@@ -19,7 +21,15 @@ Version complète du portfolio (site HTML/CSS/JavaScript, statique, compatible G
 - PFMP recherchée : 22 mars au 20 avril 2027.
 - Stage 2025 : École Polytechnique des Génies (site vitrine).
 - Compétences actuelles : HTML, CSS, JavaScript et Python.
-- Projets GitHub : TOV4R, AIMLAB, VOLTEX et portfolio.
+- Stage de novembre 2026 à Beaupréau en support informatique.
+
+## Projets à découvrir
+- [CIEL Support Desk](https://itztov4r.github.io/ciel-support-desk/) — suivi de tickets et notes de résolution.
+- [CIEL Asset Audit](https://itztov4r.github.io/ciel-asset-audit/) — exemple de rapport d’inventaire généré par Python.
+- [CIEL Subnet Lab](https://itztov4r.github.io/ciel-subnet-lab/) — calcul et visualisation de sous-réseaux IPv4.
+- [CIEL Diagnostic Trainer](https://itztov4r.github.io/Mehdi-Hmaiss/projects/ciel-diagnostic-trainer/) — six cas de diagnostic.
+- [CIEL Log Insight](https://itztov4r.github.io/ciel-log-insight/) — exemple de rapport d’analyse de journaux HTTP.
+- Autres réalisations : TOV4R, AIMLAB, VOLTEX et ce portfolio.
 - Coordonnées publiées : email professionnel et localisation générale Cholet/Chemillé-en-Anjou (pas d’adresse privée).
 
 ## Fonctionnalités testables
@@ -35,8 +45,8 @@ Version complète du portfolio (site HTML/CSS/JavaScript, statique, compatible G
 - Texte, projets, liens, email : `index.html`.
 - Styles, responsive, couleurs : `style.css`.
 - Animations, navigation et formulaire : `script.js`.
-- Le PDF `assets/cv-mehdi-hmaiss.pdf` vient de votre dossier original : pensez à vérifier sa mise à jour avant publication.
-- Les miniatures projets sont des visuels d’ambiance, **pas des captures réelles**.
+- Le PDF `assets/cv-mehdi-hmaiss.pdf` est la version imprimée de `cv.html`. Régénérez-le après toute modification du CV.
+- La carte Support Desk utilise une capture de l’application avec des tickets fictifs.
 
 ## Crédits et confidentialité
 Les photos distantes utilisées sont des illustrations Unsplash (voir `PHOTO-CREDITS.md`). Les illustrations SVG, le logo MH et l’aperçu social sont créés spécialement pour cette version. Aucune donnée personnelle sensible ni adresse privée n’a été ajoutée.
